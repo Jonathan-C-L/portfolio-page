@@ -7,11 +7,11 @@
 import { showSection } from "./nav.js";
 import { AppendAll } from "../library/lib.js";
 
-const HERO_OPEN_TO_OPPORTUNITIES = true;
+const HERO_OPEN_TO_OPPORTUNITIES = false; // set to true if you want the "Open to opportunities" badge to show
 
 export function renderHero(){
     const heroSection = document.getElementById("hero");
-    AppendAll(heroSection, [heroCTAs()]);
+    AppendAll(heroSection, [heroCTAs(), heroBadge(HERO_OPEN_TO_OPPORTUNITIES)]);
 }
 
 function heroCTAs(){
